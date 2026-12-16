@@ -5,10 +5,10 @@ export default function profile() {
     <View style={styles.container}>
       <View style={styles.box}>
         <Text style={styles.title}>My Profile</Text>
-        <Text style={styles.subtitle}>Name : Sitthichok kiddee</Text>
-        <Text style={styles.subtitle}>Student ID : 68319010015</Text>
+        <Text style={styles.subtitle}>Name : Nuttakul Saekuy</Text>
+        <Text style={styles.subtitle}>Student ID : 68319010003</Text>
         <Text style={styles.subtitle}>Major : Information Technology</Text>
-        <Text style={styles.subtitle}>Special Skill : 1.Play game 2.Play Ukulele 3.Read mind</Text>
+        <Text style={styles.subtitle}>Special Skill : 1.Sleep Over 24hr+ 2.Eat more than money in the pocket</Text>
         <Pressable style={styles.button}>Contact</Pressable>
       </View>
     </View>

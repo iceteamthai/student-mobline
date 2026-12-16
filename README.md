@@ -57,4 +57,4 @@ Join our community of developers creating universal apps.
 
 ## Application Screenshot
 
-![Student Mobile Profile](./screenshots/profile.webp)
+![Student Mobile Profile](./photo/profile.webp)

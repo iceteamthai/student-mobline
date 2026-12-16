@@ -1,0 +1,26 @@
+import { StyleSheet, Text, View, TextInput } from 'react-native'
+import React, { useState } from 'react'
+
+export default function greet() {
+  const [name, setName] = useState("");
+
+  return (
+    <View style={styles.container}>
+      <TextInput
+        style={styles.input}
+        placeholder="Enter your name"
+        value={name}
+        onChangeText={setName}
+      />
+      <Text style={styles.text}>
+        {name ? `Hello ${setName}` : "Please enter your name"}
+      </Text>
+    </View>
+  )
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, padding: 24, gap: 16 },
+  input: { borderWidth: 1, borderColor: "#cbd5e1", borderRadius: 10, padding: 12, fontSize: 18 },
+  text: { fontSize: 22 },
+});
